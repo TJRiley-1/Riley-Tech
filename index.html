@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tim Riley · Riley Tech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly local tradesperson, plainly techy; one card, one job: get Tim's details onto your phone
+   IDEA: the printed Riley Tech business card, opened up on a phone
+   PICTURE: the yellow card face (circuit lines, RT pixel tile, RILEY tech_) as the hero
+   COLOUR and TYPE: Riley Yellow #F5C518, Ink #111, white; Archivo Black / Archivo / JetBrains Mono (brand)
+   LAYOUT: one centred column, max 460px; hero, actions, services, footer band */
+:root{color-scheme:light;--y:#F5C518;--k:#111111;--w:#FFFFFF;--g:#BDBDBD;--d:#3A3A3A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--k);color:var(--w);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:460px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+.hero{position:relative;background:var(--y);color:var(--k);padding:28px 24px 30px;overflow:hidden}
+.hero svg.circ{position:absolute;right:-10px;top:-6px;width:190px;height:152px;opacity:.35}
+.kick{position:relative;margin:0 0 34px;font:700 13px/1.2 'JetBrains Mono',monospace;letter-spacing:.1em}
+.lock{position:relative;display:flex;align-items:center;gap:16px}
+.tile{width:84px;height:84px;flex:none;background:var(--k);border-radius:14px;padding:11px;display:flex;flex-direction:column;justify-content:space-between}
+.dots{display:flex;gap:4px}.dots i{width:6px;height:6px;border-radius:50%;background:#777}.dots i:first-child{background:var(--y)}
+.tile svg{display:block;align-self:center;width:60px;height:38px}
+.wm b{display:block;font:400 40px/.95 'Archivo Black',sans-serif;letter-spacing:-.01em}
+.wm span{display:flex;align-items:flex-end;font:700 34px/1.05 'JetBrains Mono',monospace}
+.wm span::after{content:"";width:20px;height:7px;margin:0 0 5px 6px;background:var(--k);animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.wm span::after{animation:none}}
+.who{position:relative;margin:30px 0 0;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.who h1{margin:0;font:400 30px/1.05 'Archivo Black',sans-serif}
+.who p{margin:4px 0 0;font-size:16px;color:var(--d)}
+.acts{padding:22px 24px 6px;display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 18px;border-radius:12px;border:2px solid var(--y);background:transparent;color:var(--y);font:700 17px/1.2 Archivo,sans-serif;text-decoration:none;cursor:pointer;width:100%}
+.btn.main{background:var(--y);color:var(--k)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn:focus-visible{outline:3px solid var(--w);outline-offset:3px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.num{margin:4px 0 0;text-align:center;font:400 26px/1.2 'Archivo Black',sans-serif;color:var(--y)}
+.num small{display:block;font:500 13px/1.6 'JetBrains Mono',monospace;color:var(--g)}
+.msg{min-height:22px;margin:0;text-align:center;font-size:14px;color:var(--g)}
+.help{padding:18px 24px 26px}
+.help h2{margin:0 0 12px;font:700 15px/1.3 'JetBrains Mono',monospace;color:var(--y)}
+.help ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.help li{display:flex;gap:12px;align-items:baseline;font-size:17px}
+.help li::before{content:"";width:9px;height:9px;flex:none;background:var(--y);transform:translateY(-2px)}
+.foot{margin-top:auto;background:var(--y);color:var(--k);padding:18px 24px calc(18px + env(safe-area-inset-bottom));font:700 14px/1.5 'JetBrains Mono',monospace;text-align:center}
+@media(max-width:360px){.wm b{font-size:34px}.wm span{font-size:29px}.tile{width:74px;height:74px}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <svg class="circ" viewBox="0 0 150 120" fill="none" stroke="#111" stroke-width="1.6" aria-hidden="true">
+      <path d="M150 18H100L88 30H60"/><circle cx="56" cy="30" r="4"/>
+      <path d="M150 42H118L104 56H84"/><circle cx="80" cy="56" r="4"/>
+      <path d="M150 66H128L116 78V100"/><circle cx="116" cy="104" r="4"/>
+      <path d="M126 0V10L112 24"/><circle cx="109" cy="27" r="3"/>
+    </svg>
+    <p class="kick">LOCAL TECH HELP</p>
+    <div class="lock" role="img" aria-label="Riley Tech logo">
+      <div class="tile"><div class="dots"><i></i><i></i><i></i></div>
+        <svg viewBox="0 0 44 28" fill="#F5C518" aria-hidden="true"><rect x="0" y="0" width="4" height="4"/><rect x="4" y="0" width="4" height="4"/><rect x="8" y="0" width="4" height="4"/><rect x="12" y="0" width="4" height="4"/><rect x="0" y="4" width="4" height="4"/><rect x="16" y="4" width="4" height="4"/><rect x="0" y="8" width="4" height="4"/><rect x="16" y="8" width="4" height="4"/><rect x="0" y="12" width="4" height="4"/><rect x="4" y="12" width="4" height="4"/><rect x="8" y="12" width="4" height="4"/><rect x="12" y="12" width="4" height="4"/><rect x="0" y="16" width="4" height="4"/><rect x="8" y="16" width="4" height="4"/><rect x="0" y="20" width="4" height="4"/><rect x="12" y="20" width="4" height="4"/><rect x="0" y="24" width="4" height="4"/><rect x="16" y="24" width="4" height="4"/><rect x="24" y="0" width="4" height="4"/><rect x="28" y="0" width="4" height="4"/><rect x="32" y="0" width="4" height="4"/><rect x="36" y="0" width="4" height="4"/><rect x="40" y="0" width="4" height="4"/><rect x="32" y="4" width="4" height="4"/><rect x="32" y="8" width="4" height="4"/><rect x="32" y="12" width="4" height="4"/><rect x="32" y="16" width="4" height="4"/><rect x="32" y="20" width="4" height="4"/><rect x="32" y="24" width="4" height="4"/></svg>
+      </div>
+      <div class="wm"><b>RILEY</b><span>tech</span></div>
+    </div>
+    <div class="who"><div><h1>Tim Riley</h1><p>Riley Tech · pay per job, no contracts, no upsell</p></div></div>
+  </header>
+
+  <section class="acts" aria-label="Contact Tim">
+    <button class="btn main" id="save" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><path d="M19 8v6M16 11h6"/></svg>
+      Save contact
+    </button>
+    <a class="btn" href="https://wa.me/447503658110">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/><path d="M8.5 9.5c.3 2.6 3.4 5.6 6 6l1.3-1.4-2-1.2-.9.8c-.9-.4-2-1.5-2.4-2.4l.8-.9-1.2-2z"/></svg>
+      Message on WhatsApp
+    </a>
+    <div class="row">
+      <a class="btn" href="tel:+447503658110">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+        Call
+      </a>
+      <button class="btn" id="copy" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        Copy number
+      </button>
+    </div>
+    <p class="num"><small>call or text</small>07503 658110</p>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="help">
+    <h2>// I can help with</h2>
+    <ul>
+      <li>Spreadsheets</li>
+      <li>Databases &amp; reports</li>
+      <li>Wi-Fi &amp; broadband</li>
+      <li>Cyber security basics</li>
+      <li>AI setup &amp; training — home &amp; business</li>
+    </ul>
+  </section>
+
+  <footer class="foot">pay_per_job · no_contract · no_upsell</footer>
+</main>
+<script>
+{
+  const VCF = "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Riley;Tim;;;\r\nFN:Tim Riley\r\nORG:Riley Tech\r\nTITLE:Local tech help\r\nTEL;TYPE=CELL,VOICE:+447503658110\r\nURL:https://wa.me/447503658110\r\nNOTE:Local tech help: spreadsheets\\, databases & reports\\, Wi-Fi & broadban\r\n d\\, cyber security basics\\, AI setup & training for home & business. Pay p\r\n er job\\, no contracts\\, no upsell. WhatsApp: wa.me/447503658110\r\nPHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQF\r\n BQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2w\r\n BDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4e\r\n Hh4eHh4eHh4eHh7/wAARCAEAAQADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAw\r\n QFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0Kx\r\n wRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3\r\n R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW\r\n 19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQ\r\n oL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAV\r\n YnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eH\r\n l6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna\r\n 4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2aiiiv5nPvQooooAKKKKACiiigAoooo\r\n AKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii\r\n gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKK\r\n KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo\r\n ooAKKKKACiiigAooooAKKKKACiivAv2hfjJc6NeT+EvCVwI75Btv79OWgY/8so/R8dW/hzgc5I\r\n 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\r\n of/iaP9dso/nf/AICw/snE9vxPlmivqb/hmjwp/wBDFrv5Q/8AxNH/AAzR4U/6GLXfyh/+Jo/1\r\n 2yj+d/8AgLD+ycT2/E+WaK+pv+GaPCn/AEMWu/lD/wDE0f8ADNHhT/oYtd/KH/4mj/XbKP53/w\r\n CAsP7JxPb8T5ZpQCSAASScADufSvqmD9mrwekoabXNelQdUDRLn8Qld54L+GHgjwjMtzpGiRm8\r\n Xpd3TGeYfRm4X/gIFc2J48y6nC9JSm/Sy+bf+TNKeT15P3rJHkn7PXwbvIb+28X+L7TyBDiXT9\r\n PlX5y/8Msi/wAOOqqec4JxgCvo2iivzDNs2xGaYh1qz9F0S7I9/DYaGHhyQCiiivMOgKKKKACi\r\n iigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK\r\n KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA\r\n ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKA\r\n CiiigAooooAKKKKACiiigAooooAKKKKACiiigD/9k=\r\nEND:VCARD\r\n";
+  const msg = document.getElementById('msg');
+  const say = t => { msg.textContent = t; };
+  const inClaude = !!(window.claude && window.claude.use);
+  const save = document.getElementById('save');
+  const DETAILS = 'Tim Riley \u2013 Riley Tech (local tech help)\nCall or text: 07503 658110\nWhatsApp: https://wa.me/447503658110';
+  if (inClaude) save.lastChild.textContent = ' Copy contact details';
+
+  save.addEventListener('click', async () => {
+    if (inClaude) {
+      try { await navigator.clipboard.writeText(DETAILS); say('Contact details copied. Paste them into a new contact or a note.'); }
+      catch (e) { say('Copy didn\u2019t work here. The number is 07503 658110.'); }
+      return;
+    }
+    try {
+      const url = URL.createObjectURL(new Blob([VCF], { type: 'text/vcard' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Tim-Riley-Riley-Tech.vcf';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      say('Opening the contact card. Tap Add or Save to keep it.');
+    } catch (e) {
+      say('Couldn\u2019t save the contact here. Tap Copy number instead.');
+    }
+  });
+
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('07503 658110'); say('Number copied: 07503 658110'); }
+    catch (e) { say('Copy didn’t work here. The number is 07503 658110.'); }
+  });
+}
+</script>
+</body>
+</html>
